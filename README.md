@@ -10,8 +10,8 @@ A metadata-driven Bronze-Silver-Gold data pipeline on the Berka banking dataset 
 | Dataset analysis, ER diagram, data dictionary | Done |
 | Metadata tables (registry, parameters, watermarks, run log) | Done |
 | Notebooks to read the table list and table parameters | Done |
-| Source to Bronze (Auto Loader) | In progress |
-| Silver (cleaning, Czech to English mapping, MERGE on loan) | Planned |
+| Source to Bronze (Auto Loader) | Done |
+| Silver (cleaning, Czech to English mapping, MERGE on loan) | In Progress |
 | Gold (customer_360, district_performance, loan_risk_summary) | Planned |
 | Data quality checks, Databricks Job and schedule | Planned |
 
